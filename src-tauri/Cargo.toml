@@ -1,0 +1,32 @@
+[package]
+name = "vault-workshop"
+version = "0.1.0"
+description = "Secure minimalist Tauri password manager workshop app"
+authors = ["BITS Workshop"]
+license = "MIT"
+repository = ""
+edition = "2021"
+build = "build.rs"
+
+[build-dependencies]
+tauri-build = { version = "=1.5.6", features = [] }
+
+[dependencies]
+aes-gcm = "0.10"
+argon2 = "0.5"
+rand_core = { version = "0.6", features = ["getrandom"] }
+serde = { version = "1.0", features = ["derive"] }
+serde_json = "1.0"
+tauri = { version = "=1.8.3", features = [] }
+thiserror = "1.0"
+time = "=0.3.47"
+tracing = "0.1"
+tracing-subscriber = { version = "0.3", features = ["env-filter"] }
+uuid = { version = "1.11", features = ["v4", "serde"] }
+zeroize = "1.8"
+
+[dev-dependencies]
+tempfile = "3.14"
+
+[features]
+custom-protocol = ["tauri/custom-protocol"]

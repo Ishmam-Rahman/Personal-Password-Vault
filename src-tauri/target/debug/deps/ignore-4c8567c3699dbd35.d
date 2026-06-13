@@ -1,0 +1,12 @@
+/Users/ishmam/Documents/Personal_Code_Workspace/workshop-1-ai-project/src-tauri/target/debug/deps/ignore-4c8567c3699dbd35.d: /Users/ishmam/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/ignore-0.4.26/src/lib.rs /Users/ishmam/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/ignore-0.4.26/src/default_types.rs /Users/ishmam/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/ignore-0.4.26/src/dir.rs /Users/ishmam/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/ignore-0.4.26/src/gitignore.rs /Users/ishmam/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/ignore-0.4.26/src/overrides.rs /Users/ishmam/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/ignore-0.4.26/src/pathutil.rs /Users/ishmam/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/ignore-0.4.26/src/types.rs /Users/ishmam/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/ignore-0.4.26/src/walk.rs
+
+/Users/ishmam/Documents/Personal_Code_Workspace/workshop-1-ai-project/src-tauri/target/debug/deps/libignore-4c8567c3699dbd35.rmeta: /Users/ishmam/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/ignore-0.4.26/src/lib.rs /Users/ishmam/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/ignore-0.4.26/src/default_types.rs /Users/ishmam/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/ignore-0.4.26/src/dir.rs /Users/ishmam/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/ignore-0.4.26/src/gitignore.rs /Users/ishmam/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/ignore-0.4.26/src/overrides.rs /Users/ishmam/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/ignore-0.4.26/src/pathutil.rs /Users/ishmam/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/ignore-0.4.26/src/types.rs /Users/ishmam/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/ignore-0.4.26/src/walk.rs
+
+/Users/ishmam/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/ignore-0.4.26/src/lib.rs:
+/Users/ishmam/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/ignore-0.4.26/src/default_types.rs:
+/Users/ishmam/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/ignore-0.4.26/src/dir.rs:
+/Users/ishmam/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/ignore-0.4.26/src/gitignore.rs:
+/Users/ishmam/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/ignore-0.4.26/src/overrides.rs:
+/Users/ishmam/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/ignore-0.4.26/src/pathutil.rs:
+/Users/ishmam/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/ignore-0.4.26/src/types.rs:
+/Users/ishmam/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/ignore-0.4.26/src/walk.rs:
